@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-theme="midnight" data-accent="electric">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0f17" />
+    <meta name="description" content="Mines - a premium minesweeper puzzle game." />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Mines" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+    <title>Mines</title>
+    <style>
+      html,body{margin:0;height:100%;background:#0b0f17}
+      .boot{max-width:720px;margin:0 auto;padding:calc(env(safe-area-inset-top,0px) + 16px) 16px;display:flex;flex-direction:column;gap:14px}
+      .boot i{display:block;border-radius:14px;background:linear-gradient(90deg,#111826,#172033,#111826);background-size:200% 100%;animation:bs 1.4s linear infinite}
+      @keyframes bs{from{background-position:200% 0}to{background-position:-200% 0}}
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot">
+        <i style="height:48px;width:50%"></i>
+        <i style="height:52px"></i>
+        <i style="height:340px"></i>
+        <i style="height:48px"></i>
+      </div>
+    </div>
+    <noscript>Mines needs JavaScript to run.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
